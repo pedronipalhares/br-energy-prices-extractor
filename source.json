@@ -1,0 +1,23 @@
+{
+  "name": "Brazil · Energy prices",
+  "hosts": [
+    "dadosabertos.ccee.org.br",
+    "pda-download.ccee.org.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_energy_prices",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_ENERGY_PRICES.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
